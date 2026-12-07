@@ -44,12 +44,12 @@ Total: **407** lines of code across **2** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 2 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 1 | 2 | 2 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 1 | 4 | 4 | 0 | 1 | 0 |
-| 360d | 2025-12-11 | 1 | 4 | 5 | 0 | 2 | 0 |
-| last720d | 2024-12-16 | 2 | 42 | 6 | 4 | 6 | 51 |
+| 30d | 2026-11-07 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-08 | 0 | 0 | 2 | 0 | 0 | 0 |
+| 90d | 2026-09-08 | 1 | 2 | 2 | 0 | 0 | 3 |
+| last180d | 2026-06-10 | 1 | 4 | 4 | 0 | 1 | 4 |
+| 360d | 2025-12-12 | 1 | 4 | 5 | 0 | 2 | 5 |
+| last720d | 2024-12-17 | 2 | 42 | 6 | 4 | 6 | 51 |
 
 ## Release assets
 
@@ -112,6 +112,18 @@ Total: **407** lines of code across **2** files in the top 5 languages.
 | [skate_1.1.0_x86.apk](https://github.com/charmbracelet/skate/releases/download/v1.1.0/skate_1.1.0_x86.apk) | 5.2 MiB | `other` |
 | [skate_1.1.0_x86_64.apk](https://github.com/charmbracelet/skate/releases/download/v1.1.0/skate_1.1.0_x86_64.apk) | 5.4 MiB | `other` |
 
+## Distribution status
+
+Reported by **47** distros on [repology.org](https://repology.org/project/skate). **9** are ✅ on the latest upstream release, **36** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.1.0` | ✅ latest |
+| Homebrew | `1.1.0` | ✅ latest |
+| Nix unstable | `1.1.0` | ✅ latest |
+| Void | `1.1.0` | ✅ latest |
+| Alpine edge | `1.0.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for skate lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `skate` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -121,4 +133,4 @@ Install metadata for skate lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:33:31Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:29:08Z._
