@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 5354,
       "digest": "sha256:bd6685dd7215801ea7269f522906a97648f477c529834a02ee2a9356914d8dbc",
-      "download_count": 194,
+      "download_count": 196,
       "created_at": "2026-09-28T08:32:48Z",
       "updated_at": "2026-09-28T08:32:49Z",
       "browser_download_url": "https://github.com/charmbracelet/skate/releases/download/v1.1.0/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 10272,
       "digest": "sha256:b1deab9b6eb521302d66f442da1f8c6e7ce5bf70d4223dbe4fff0c30e61d5d7c",
-      "download_count": 159,
+      "download_count": 160,
       "created_at": "2026-09-28T08:32:48Z",
       "updated_at": "2026-09-28T08:32:49Z",
       "browser_download_url": "https://github.com/charmbracelet/skate/releases/download/v1.1.0/checksums.txt.sigstore.json"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 14497,
       "digest": "sha256:faff45b7fc08ea8ab5402e685a06f822f01400b1ec6cc0cf7e2dbee1ddb789f8",
-      "download_count": 37,
+      "download_count": 38,
       "created_at": "2026-09-28T08:32:46Z",
       "updated_at": "2026-09-28T08:32:46Z",
       "browser_download_url": "https://github.com/charmbracelet/skate/releases/download/v1.1.0/skate-1.1.0.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 5125191,
       "digest": "sha256:4d5502c93c2dcd281477d80f734d08ec5fee1074e413b68cb58fc3e233d690e8",
-      "download_count": 404,
+      "download_count": 407,
       "created_at": "2026-09-28T08:32:46Z",
       "updated_at": "2026-09-28T08:32:47Z",
       "browser_download_url": "https://github.com/charmbracelet/skate/releases/download/v1.1.0/skate_1.1.0_Darwin_arm64.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 5202923,
       "digest": "sha256:1ccb153b8fdabd5a74f56c37c16490a467d509e4a40789f4e33882a75f7df266",
-      "download_count": 32,
+      "download_count": 33,
       "created_at": "2026-09-28T08:32:45Z",
       "updated_at": "2026-09-28T08:32:46Z",
       "browser_download_url": "https://github.com/charmbracelet/skate/releases/download/v1.1.0/skate_1.1.0_Freebsd_arm.tar.gz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 4901686,
       "digest": "sha256:ed7ba22f43df5d9b9129d18e58e8539f8d2395bf9028fd51110a0483c4fe119c",
-      "download_count": 31,
+      "download_count": 32,
       "created_at": "2026-09-28T08:32:46Z",
       "updated_at": "2026-09-28T08:32:47Z",
       "browser_download_url": "https://github.com/charmbracelet/skate/releases/download/v1.1.0/skate_1.1.0_Freebsd_arm64.tar.gz"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 5283646,
       "digest": "sha256:acfc8f44a10b19e9c3cb700389b7177ba6e822915403ec4965beee3e33ec685f",
-      "download_count": 34,
+      "download_count": 35,
       "created_at": "2026-09-28T08:32:45Z",
       "updated_at": "2026-09-28T08:32:46Z",
       "browser_download_url": "https://github.com/charmbracelet/skate/releases/download/v1.1.0/skate_1.1.0_Freebsd_i386.tar.gz"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 5229015,
       "digest": "sha256:411f1450c382d394d4c6ea1c7282d2c2fbd8d7c48a4d9c05b04e60418ad03088",
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2026-09-28T08:32:45Z",
       "updated_at": "2026-09-28T08:32:46Z",
       "browser_download_url": "https://github.com/charmbracelet/skate/releases/download/v1.1.0/skate_1.1.0_Linux_arm.tar.gz"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 4927070,
       "digest": "sha256:bb8b413929f4b17d87ec84920316151dbd14090331a7a8fa90958daa4c65a12c",
-      "download_count": 176,
+      "download_count": 179,
       "created_at": "2026-09-28T08:32:45Z",
       "updated_at": "2026-09-28T08:32:46Z",
       "browser_download_url": "https://github.com/charmbracelet/skate/releases/download/v1.1.0/skate_1.1.0_Linux_arm64.tar.gz"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 5428405,
       "digest": "sha256:7bfb03f62dcb1c76a7dec55403b897a5b176da78bb9dfc783e678f03d0aae8ca",
-      "download_count": 2170,
+      "download_count": 2309,
       "created_at": "2026-09-28T08:32:45Z",
       "updated_at": "2026-09-28T08:32:46Z",
       "browser_download_url": "https://github.com/charmbracelet/skate/releases/download/v1.1.0/skate_1.1.0_Linux_x86_64.tar.gz"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 5190403,
       "digest": "sha256:a74e1e7ebd81ea2171b2d9f88abc6c7f0729378c3aecc338b6c6063c6d348307",
-      "download_count": 31,
+      "download_count": 32,
       "created_at": "2026-09-28T08:32:45Z",
       "updated_at": "2026-09-28T08:32:46Z",
       "browser_download_url": "https://github.com/charmbracelet/skate/releases/download/v1.1.0/skate_1.1.0_Netbsd_arm.tar.gz"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 4890265,
       "digest": "sha256:5377047839d2023a79e496b2110581efffc50a03af296fcdf86db91b30c253c4",
-      "download_count": 32,
+      "download_count": 33,
       "created_at": "2026-09-28T08:32:46Z",
       "updated_at": "2026-09-28T08:32:47Z",
       "browser_download_url": "https://github.com/charmbracelet/skate/releases/download/v1.1.0/skate_1.1.0_Netbsd_arm64.tar.gz"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 5274904,
       "digest": "sha256:975a98f5272001c95570c86722a3dd8c3ee5e7b94d0f25e473d45478a5e8e7e1",
-      "download_count": 31,
+      "download_count": 32,
       "created_at": "2026-09-28T08:32:45Z",
       "updated_at": "2026-09-28T08:32:46Z",
       "browser_download_url": "https://github.com/charmbracelet/skate/releases/download/v1.1.0/skate_1.1.0_Netbsd_i386.tar.gz"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 5200622,
       "digest": "sha256:0adfeaf0188a1eb53e17386df05dce4d421a59909dd54221717a117f0d4fe7e3",
-      "download_count": 32,
+      "download_count": 33,
       "created_at": "2026-09-28T08:32:45Z",
       "updated_at": "2026-09-28T08:32:46Z",
       "browser_download_url": "https://github.com/charmbracelet/skate/releases/download/v1.1.0/skate_1.1.0_Openbsd_arm.tar.gz"
@@ -1651,7 +1651,7 @@
       "state": "uploaded",
       "size": 4901283,
       "digest": "sha256:8714f9871bd85a2367feb12345621261561365d068e505e35d693f03cb646b72",
-      "download_count": 31,
+      "download_count": 32,
       "created_at": "2026-09-28T08:32:45Z",
       "updated_at": "2026-09-28T08:32:46Z",
       "browser_download_url": "https://github.com/charmbracelet/skate/releases/download/v1.1.0/skate_1.1.0_Openbsd_arm64.tar.gz"
@@ -1867,7 +1867,7 @@
       "state": "uploaded",
       "size": 5538617,
       "digest": "sha256:d9ab9db08c73dab85a6f70031ea24160151eb05875883fb709cea540bb49bb7c",
-      "download_count": 332,
+      "download_count": 336,
       "created_at": "2026-09-28T08:32:45Z",
       "updated_at": "2026-09-28T08:32:46Z",
       "browser_download_url": "https://github.com/charmbracelet/skate/releases/download/v1.1.0/skate_1.1.0_Windows_i386.zip"
@@ -1939,7 +1939,7 @@
       "state": "uploaded",
       "size": 5584411,
       "digest": "sha256:c7378f0192c0cb0aaa07cd1057453e644d0be2101139d66ae20d28b48b6b8b52",
-      "download_count": 602,
+      "download_count": 609,
       "created_at": "2026-09-28T08:32:45Z",
       "updated_at": "2026-09-28T08:32:46Z",
       "browser_download_url": "https://github.com/charmbracelet/skate/releases/download/v1.1.0/skate_1.1.0_Windows_x86_64.zip"
